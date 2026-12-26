@@ -1,3 +1,4 @@
+<img width="1280" height="720" alt="2026122617503800" src="https://github.com/user-attachments/assets/7845a11f-b660-432b-b064-9492ab72c54d" />
 # SpoilerAlert-NX — Nintendo Switch Native Port
 
 Native C++17 / OpenGL ES 2.0 / `libnx` Nintendo Switch port of **Spoiler Alert** (by MegaFuzz / tinyBuild), ported by **Bonano**.
@@ -5,7 +6,7 @@ Native C++17 / OpenGL ES 2.0 / `libnx` Nintendo Switch port of **Spoiler Alert**
 > **Vietnamese / Tiếng Việt:** Bản port gốc chạy trực tiếp (native) tựa game **Spoiler Alert** lên máy Nintendo Switch (Atmosphère), hỗ trợ đầy đủ cả chế độ Docked TV, Handheld và cảm ứng.
 
 ---
-
+<img width="1280" height="720" alt="2026122617505300" src="https://github.com/user-attachments/assets/22d8eba0-ae5f-48ed-8270-8e9ff9e89f9c" />
 ## Features / Tính năng nổi bật
 
 - **Native GameMaker BC13 VM in C++17**: Runs `data.win` directly on Switch ARM64 with zero emulation overhead.
@@ -14,7 +15,7 @@ Native C++17 / OpenGL ES 2.0 / `libnx` Nintendo Switch port of **Spoiler Alert**
 - **Real-Time OGG & WAV Audio (`audout`)**: Background music streaming via `stb_vorbis` + SFX mixing.
 - **Optional External Localization (`vi_strings.txt`)**: Built-in UTF-8 bitmap font engine supports external language packs without modifying `data.win`.
 - **Both NRO & Standalone Home Menu NSP Support**: Reads assets from `romfs:/data/` (NSP) or `sdmc:/switch/spoiler_alert/` (NRO), keeping saves on `sdmc:/switch/spoiler_alert/save/`.
-
+<img width="1280" height="720" alt="2026122617504800" src="https://github.com/user-attachments/assets/94d0b89a-1a1c-4c48-94c1-df777bd46d83" />
 ---
 
 ## Nintendo Switch Controls / Bảng điều khiển trên Switch
@@ -32,6 +33,7 @@ Native C++17 / OpenGL ES 2.0 / `libnx` Nintendo Switch port of **Spoiler Alert**
 | **Plus (+) + Minus (-)** | Exit to hbmenu | Thoát game về hbmenu |
 
 ---
+<img width="1280" height="720" alt="2026122617505800" src="https://github.com/user-attachments/assets/3940ca71-174d-4fbf-ba09-282efca773bd" />
 
 ## Installation (English)
 
@@ -52,6 +54,7 @@ Native C++17 / OpenGL ES 2.0 / `libnx` Nintendo Switch port of **Spoiler Alert**
 4. Install the `.nsp` via DBI, Tinfoil, or Awoo Installer.
 
 ---
+<img width="1280" height="720" alt="2026122618084000" src="https://github.com/user-attachments/assets/8cddb4ea-307b-4efa-83f1-ff1fc76d95a8" />
 
 ## Hướng dẫn cài đặt (Tiếng Việt)
 
@@ -75,6 +78,7 @@ Native C++17 / OpenGL ES 2.0 / `libnx` Nintendo Switch port of **Spoiler Alert**
 4. Cài file `SpoilerAlert_EN_v1.0.nsp` lên Switch bằng **DBI**, **Tinfoil** hoặc **Awoo Installer**.
 
 ---
+<img width="1280" height="720" alt="2026122618093500" src="https://github.com/user-attachments/assets/85ce2ff7-6227-4fe8-94bb-470ab2954d0b" />
 
 ## Building from Source / Tự biên dịch từ mã nguồn
 
@@ -89,7 +93,7 @@ python build_switch.py
 Output `.nro` is written to `SD_CARD/switch/spoiler_alert/SpoilerAlert.nro`.
 
 ---
-
+<img width="1280" height="720" alt="2026122618163600" src="https://github.com/user-attachments/assets/4b0950ed-1bbc-449d-b93b-eeb89eb04b90" />
 ## Credits
 
 - **Original Game**: Spoiler Alert © MegaFuzz / tinyBuild
