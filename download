@@ -1,0 +1,13 @@
+build/
+RELEASE/
+SD_CARD/
+tools/
+*.nro
+*.nsp
+*.elf
+*.nacp
+*.keys
+data.win
+*.ogg
+*.log
+__pycache__/
